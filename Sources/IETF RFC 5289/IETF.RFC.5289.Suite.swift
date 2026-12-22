@@ -2,7 +2,7 @@ public import IETF_RFC_5246
 public import IETF_RFC_8446
 
 extension IETF.RFC.`5289` {
-    @frozen public enum Suite: Sendable, Hashable, CaseIterable {
+    @frozen public enum Suite: Hashable, CaseIterable {
         case ecdheEcdsaWithAes128GcmSha256
 
         case ecdheRsaWithAes128GcmSha256
