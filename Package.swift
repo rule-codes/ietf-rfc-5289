@@ -17,7 +17,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/rule-codes/ietf-rfc", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-5246", branch: "main"),
-        .package(url: "https://github.com/rule-codes/ietf-rfc-8446", branch: "main"),
+        .package(url: "https://github.com/rule-codes/ietf-rfc-9846", branch: "main"),
     ],
     targets: [
         .target(
@@ -25,7 +25,7 @@ let package = Package(
             dependencies: [
                 .product(name: "IETF RFC", package: "ietf-rfc"),
                 .product(name: "IETF RFC 5246", package: "ietf-rfc-5246"),
-                .product(name: "IETF RFC 8446", package: "ietf-rfc-8446"),
+                .product(name: "IETF RFC 9846", package: "ietf-rfc-9846"),
             ]
         ),
         .testTarget(
@@ -33,7 +33,7 @@ let package = Package(
             dependencies: [
                 .target(name: "IETF RFC 5289"),
                 .product(name: "IETF RFC 5246", package: "ietf-rfc-5246"),
-                .product(name: "IETF RFC 8446", package: "ietf-rfc-8446"),
+                .product(name: "IETF RFC 9846", package: "ietf-rfc-9846"),
             ]
         ),
     ],

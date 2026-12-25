@@ -1,5 +1,5 @@
 public import IETF_RFC_5246
-public import IETF_RFC_8446
+public import IETF_RFC_9846
 
 extension IETF.RFC.`5289` {
     @frozen public enum Suite: Hashable, CaseIterable {
@@ -10,15 +10,15 @@ extension IETF.RFC.`5289` {
 }
 
 extension IETF.RFC.`5289`.Suite {
-    public init?(_ cipherSuite: IETF.RFC.`8446`.CipherSuite) {
+    public init?(_ cipherSuite: IETF.RFC.`9846`.CipherSuite) {
         guard let suite = Self.allCases.first(where: { $0.cipherSuite == cipherSuite }) else { return nil }
         self = suite
     }
 
-    public var cipherSuite: IETF.RFC.`8446`.CipherSuite {
+    public var cipherSuite: IETF.RFC.`9846`.CipherSuite {
         switch self {
-        case .ecdheEcdsaWithAes128GcmSha256: IETF.RFC.`8446`.CipherSuite(rawValue: 0xC02B)
-        case .ecdheRsaWithAes128GcmSha256: IETF.RFC.`8446`.CipherSuite(rawValue: 0xC02F)
+        case .ecdheEcdsaWithAes128GcmSha256: IETF.RFC.`9846`.CipherSuite(rawValue: 0xC02B)
+        case .ecdheRsaWithAes128GcmSha256: IETF.RFC.`9846`.CipherSuite(rawValue: 0xC02F)
         }
     }
 
